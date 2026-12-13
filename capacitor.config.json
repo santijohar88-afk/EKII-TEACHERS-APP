@@ -1,0 +1,6 @@
+{
+  "appId": "com.eki.teacher",
+  "appName": "EKII Teacher",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
